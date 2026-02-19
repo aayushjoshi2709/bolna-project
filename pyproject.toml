@@ -1,0 +1,13 @@
+[project]
+name = "bolna-project"
+version = "0.1.0"
+description = "This project is made by aayush joshi as a completion of assignment given by bolne in there backend hiring process"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "asyncio>=4.0.0",
+    "bs4>=0.0.2",
+    "feedparser>=6.0.12",
+    "python-dotenv>=1.2.1",
+]
